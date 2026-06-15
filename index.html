@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Validation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<form id="formvalidation">
+
+  <h1>Create Account</h1>
+
+  <div class="input-group">
+    <label>First Name</label>
+    <input type="text" id="first-name" placeholder="Enter first name">
+    <small id="firstNameError"></small>
+  </div>
+
+  <div class="input-group">
+    <label>Middle Name</label>
+    <input type="text" id="middle-name" placeholder="Enter middle name">
+  </div>
+
+  <div class="input-group">
+    <label>Last Name</label>
+    <input type="text" id="last-name" placeholder="Enter last name">
+    <small id="lastNameError"></small>
+  </div>
+
+  <div class="input-group">
+    <label>Email</label>
+    <input type="text" id="email" placeholder="Enter your email">
+    <small id="emailError"></small>
+  </div>
+
+  <div class="input-group">
+    <label>Phone Number</label>
+    <input type="tel" id="phoneNumber" placeholder="Enter phone number">
+    <small id="phoneNumberError"></small>
+  </div>
+
+  <div class="input-group">
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter password">
+    <small id="passwordError"></small>
+  </div>
+
+  <div class="input-group">
+    <label>Confirm Password</label>
+    <input type="password" id="confrimPassword" placeholder="Confirm password">
+    <small id="confirmPasswordError"></small>
+  </div>
+
+  <div class="terms">
+    <input type="checkbox" id="terms">
+    <label for="terms">
+      I agree to the Terms & Conditions
+    </label>
+  </div>
+
+  <small id="termsError"></small>
+
+  <button type="submit">Register</button>
+
+  <p id="successMessage"></p>
+
+</form>
+
+<script src="server.js"></script>
+
+</body>
+</html>
